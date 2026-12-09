@@ -1,12 +1,12 @@
 cask "azd" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.40.1"
+  version "1.40.2"
 
-  sha256 arm: "d285431359ed9bac23835921e7d82a0b6391e0ea82dbeccd2ede285b4f14f21e",
-         intel: "a621181b6b2344f8ad4bd5670ace9e9ab84f397ec01b90f30f4f6eab8b48a39c",
-         arm64_linux: "5e1813cb8b7a36311c531b2f81f8b077b10f46534e98340b78005993c759b4eb",
-         x86_64_linux: "ad3efa62f949487b86cfb06dee54c7514438565e0575ebb65b67616bb27613ff"
+  sha256 arm: "fc37540927bd985f8bde8172bc31b0694582314b16e1058b6f3af3f439acf370",
+         intel: "9087179f810e1d83c5c01bcfccc24592a61922d240c1b0f6318e59570ef96c09",
+         arm64_linux: "27b8b3eec818c894f69684253189bab331513a1121451a1e554ef4496682918d",
+         x86_64_linux: "8fc20e54fef3c6e0e9feb91609d06e0f4e5b5fa623bc3f90d6ff56947fe57f1b"
 
   # File extension differs between mac (.zip) and linux (.tar.gz)
   on_macos do
