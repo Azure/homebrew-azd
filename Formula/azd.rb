@@ -4,23 +4,23 @@ class Azd < Formula
   
   if OS.mac?
     if Hardware::CPU.intel?
-      url "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.2/azd-darwin-amd64.zip"
-      sha256 "9087179f810e1d83c5c01bcfccc24592a61922d240c1b0f6318e59570ef96c09"
+      url "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.41.0/azd-darwin-amd64.zip"
+      sha256 "a0473037c06d7d6da9f6164de616d3f181723cc497f0dfe96d6e48bc1e4c1f24"
     elsif Hardware::CPU.arm?
-      url "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.2/azd-darwin-arm64.zip"
-      sha256 "fc37540927bd985f8bde8172bc31b0694582314b16e1058b6f3af3f439acf370"
+      url "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.41.0/azd-darwin-arm64.zip"
+      sha256 "183ff91592f3d3184f7b50766e15d7ca0d0c1d59e0d984bd58b2607d4db3e44d"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.2/azd-linux-amd64.tar.gz"
-      sha256 "8fc20e54fef3c6e0e9feb91609d06e0f4e5b5fa623bc3f90d6ff56947fe57f1b"
+      url "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.41.0/azd-linux-amd64.tar.gz"
+      sha256 "fe64f8862ddc63516ab4a85df13c9fcbead36bbf09acb239291915434a725d55"
     elsif Hardware::CPU.arm?
-      url "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.40.2/azd-linux-arm64.tar.gz"
-      sha256 "27b8b3eec818c894f69684253189bab331513a1121451a1e554ef4496682918d"
+      url "https://github.com/Azure/azure-dev/releases/download/azure-dev-cli_1.41.0/azd-linux-arm64.tar.gz"
+      sha256 "71c9c97de9f319a449509519c4d409303beb41142795bd1dcbf260fa474bd8db"
     end
   end
 
-  version "1.40.2"
+  version "1.41.0"
   
   license "MIT"
 
